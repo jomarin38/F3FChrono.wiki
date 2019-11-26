@@ -32,7 +32,7 @@ sudo apt update
 sudo apt install mariadb-server
 ```
 
-## Install Mysql Workbench to perform database tasks easily
+## Install Mysql Workbench to perform database configuration easily
 
 ### On Ubuntu
 
