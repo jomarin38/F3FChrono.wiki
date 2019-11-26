@@ -13,12 +13,21 @@ To make it easier to use, I packaged it into a library. Follow following steps t
 
 # How to setup database
 
-Basically the steps are :
+Basically the steps are (more detailled desciption for each steps to come below) :
 * Install MariaDB (or MySQL) if not already installed
 * Create a mysql schema named f3f_chrono
 * Create a mysql user named f3f_ctrl with password F3FCtrl
 * Grant DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE privileges to user f3f_ctrl on f3f_chrono schema
 * Run one of the scripts located in F3FChrono/setup depending if you want to create only database structure or structure with a preloaded Event
+
+## Installing MariaDB
+
+### On Ubuntu
+
+```
+sudo apt update
+sudo apt install mariadb-server
+```
 
 
 
