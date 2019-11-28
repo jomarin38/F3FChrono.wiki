@@ -23,7 +23,7 @@ Basically the steps are (more detailled desciption for each steps to come below)
 
 I plan to create a script to to the 4 last points automatically but for the moment they must be done manually.
 
-## Installing MariaDB
+## Installing and configuring MariaDB
 
 ### On Ubuntu
 
@@ -43,6 +43,11 @@ source <path_to_F3FChrono_project>/setup/DatabaseStructureAndData.sql
 GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE ON f3f_chrono.* TO f3f_ctrl@localhost;
 exit
 ```
+Starting mysql service :
+```
+sudo service mysql start
+```
+
 
 ## Install Mysql Workbench to perform database configuration easily
 
