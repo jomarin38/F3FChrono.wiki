@@ -31,6 +31,18 @@ I plan to create a script to to the 4 last points automatically but for the mome
 sudo apt update
 sudo apt install mariadb-server
 ```
+In command line type :
+
+```
+sudo mysql -u root
+```
+In the mysql prompt :
+```
+CREATE USER 'f3f_ctrl'@'localhost' IDENTIFIED BY 'F3FCtrl';
+source <path_to_F3FChrono_project>/setup/DatabaseStructureAndData.sql
+GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE ON f3f_chrono.* TO f3f_ctrl@localhost;
+exit
+```
 
 ## Install Mysql Workbench to perform database configuration easily
 
