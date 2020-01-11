@@ -40,7 +40,7 @@ In the mysql prompt :
 ```
 CREATE USER 'f3f_ctrl'@'localhost' IDENTIFIED BY 'F3FCtrl';
 source <path_to_F3FChrono_project>/setup/DatabaseStructureAndData.sql;
-GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE ON f3f_chrono.* TO f3f_ctrl@localhost;
+GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE, LOCK TABLES ON f3f_chrono.* TO f3f_ctrl@localhost;
 exit;
 ```
 Starting mysql service :
