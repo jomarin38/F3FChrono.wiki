@@ -11,6 +11,13 @@ To make it easier to use, I packaged it into a library. Follow following steps t
 * Open a command prompt, move to the directory where you downloaded the whl file and install it using pip : 
    `pip install RPi-0.1-py3-none-any.whl`
 
+# How to install PyQt5 on raspbian
+
+```
+sudo apt-get update
+sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
+```
+
 # How to setup database
 
 Basically the steps are (more detailled desciption for each steps to come below) :
