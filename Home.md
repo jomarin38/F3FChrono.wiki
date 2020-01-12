@@ -39,7 +39,7 @@ I plan to create a script to to the 4 last points automatically but for the mome
 
 ## Installing and configuring MariaDB
 
-### On Ubuntu
+### On Ubuntu or Raspbian
 
 ```
 sudo apt update
