@@ -11,6 +11,13 @@ To make it easier to use, I packaged it into a library. Follow following steps t
 * Open a command prompt, move to the directory where you downloaded the whl file and install it using pip : 
    `pip install RPi-0.1-py3-none-any.whl`
 
+# How to install numpy on raspbian
+
+Following package has to be installed in order to make numpy work :
+```
+sudo apt-get install libatlas-base-dev
+```
+
 # How to install PyQt5 on raspbian
 
 ```
