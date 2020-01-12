@@ -17,6 +17,15 @@ Following package has to be installed in order to make numpy work :
 ```
 sudo apt-get install libatlas-base-dev
 ```
+then use pip3 command to install numpy :+1: 
+```
+pip3 install numpy
+```
+# How to install scipy on Raspbian
+
+```
+sudo apt-get install python3-scipy
+```
 
 # How to install PyQt5 on Raspbian
 
