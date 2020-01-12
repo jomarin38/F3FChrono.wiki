@@ -17,7 +17,7 @@ Following package has to be installed in order to make numpy work :
 ```
 sudo apt-get install libatlas-base-dev
 ```
-then use pip3 command to install numpy :+1: 
+then use pip3 command to install numpy :
 ```
 pip3 install numpy
 ```
