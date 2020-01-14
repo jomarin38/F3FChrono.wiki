@@ -11,15 +11,21 @@ To make it easier to use, I packaged it into a library. Follow following steps t
 * Open a command prompt, move to the directory where you downloaded the whl file and install it using pip : 
    `pip install RPi-0.1-py3-none-any.whl`
 
-# How to install numpy on Raspbian
+# How to install numpy, scipy and pandas on Raspbian
 
-Following package has to be installed in order to make numpy work :
+On raspbian, numpy, scipy and pandas should not be installed using pip3 because compilation of scipy is very likely to fail because of the lack of memory.
+
+First of all, uninstall all versions of numpy, scipy and pandas :
+```
+pip3 uninstall pandas
+pip3 uninstall scipy
+pip3 uninstall numpy
+```
+
+Then, install following packages :
 ```
 sudo apt-get install libatlas-base-dev
-```
-then use pip3 command to install numpy :
-```
-pip3 install numpy
+sudo apt-get install python3-numpy python3-scipy python3-pandas
 ```
 # How to install scipy on Raspbian
 
@@ -63,6 +69,8 @@ In the mysql prompt :
 ```
 CREATE USER 'f3f_ctrl'@'localhost' IDENTIFIED BY 'F3FCtrl';
 source <path_to_F3FChrono_project>/setup/DatabaseStructureAndData.sql;
+UPDATE `f3f_chrono`.`event` SET `name`='F3F Puy de Manse / Faisses 2019' WHERE `event_id`='1';
+UPDATE f3f_chrono.round SET valid=1 WHERE event_id=1 AND round_number<=20;
 GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE, LOCK TABLES ON f3f_chrono.* TO f3f_ctrl@localhost;
 exit;
 ```
