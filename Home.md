@@ -27,11 +27,6 @@ Then, install following packages :
 sudo apt-get install libatlas-base-dev
 sudo apt-get install python3-numpy python3-scipy python3-pandas
 ```
-# How to install scipy on Raspbian
-
-```
-sudo apt-get install python3-scipy
-```
 
 # How to install PyQt5 on Raspbian
 
