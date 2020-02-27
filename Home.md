@@ -88,3 +88,14 @@ sudo apt install mysql-workbench
 ```
 python manage.py runserver 0.0.0.0:8000
 ```
+
+## Apply migrations to enable authentication
+
+```
+python3 manage.py migrate
+```
+## Create superuser
+
+```
+python3 manage.py createsuperuser
+```
