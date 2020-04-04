@@ -34,6 +34,7 @@ sudo apt-get install python3-numpy python3-scipy python3-pandas
 sudo apt-get update
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 sudo apt-get install python3-pyqt5.qtmultimedia
+sudo apt-get install pulseaudio
 ```
 
 # How to setup database
