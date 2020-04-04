@@ -33,6 +33,7 @@ sudo apt-get install python3-numpy python3-scipy python3-pandas
 ```
 sudo apt-get update
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
+sudo apt-get install python3-pyqt5.qtmultimedia
 ```
 
 # How to setup database
@@ -100,6 +101,25 @@ python3 manage.py migrate
 python3 manage.py createsuperuser
 ```
 
-#TOOLS
-##How to resize the root partition
+# TOOLS
+## How to resize the raspbian root partition
 https://raspberrypi.stackexchange.com/questions/499/how-can-i-resize-my-root-partition
+
+## How to install display driver
+all informations here : https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)
+### install driver
+```
+git clone https://github.com/waveshare/LCD-show.git
+cd LCD-show/
+chmod +x LCD35-show 'only the first time
+```
+### Active display 3.5
+```
+./LCD35-show
+if you want 180° orientation, it's necessary for race management PCB
+./LCD35-show 180
+```
+### Active HDMI display
+```
+./LCD-hdmi
+```
