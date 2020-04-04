@@ -108,27 +108,3 @@ python3 manage.py migrate
 ```
 python3 manage.py createsuperuser
 ```
-
-# Tools & Ressources
-## How to resize the raspbian root partition
-https://raspberrypi.stackexchange.com/questions/499/how-can-i-resize-my-root-partition
-
-## How to install display driver
-all informations here : https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)
-### install driver
-```
-git clone https://github.com/waveshare/LCD-show.git
-cd LCD-show/
-chmod +x LCD35-show 'only the first time
-```
-### Active display 3.5
-```
-./LCD35-show
-if you want 180° orientation, it's necessary for race management PCB
-./LCD35-show 180
-```
-### Active HDMI display
-```
-./LCD-hdmi
-```
-
