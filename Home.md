@@ -99,3 +99,7 @@ python3 manage.py migrate
 ```
 python3 manage.py createsuperuser
 ```
+
+#TOOLS
+##How to resize the root partition
+https://raspberrypi.stackexchange.com/questions/499/how-can-i-resize-my-root-partition
