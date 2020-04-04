@@ -91,7 +91,8 @@ sudo apt install mysql-workbench
 
 ## installing and configuring Django server
 ```
-sudo apt install python3-django
+pip3 install Django
+'Install Django V1 sudo apt install python3-django
 ```
 ### Start Django server
 ```
