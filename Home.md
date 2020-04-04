@@ -85,7 +85,7 @@ sudo apt update
 sudo apt install mysql-workbench
 ```
 
-##installing and configuring Django server
+## installing and configuring Django server
 ```
 sudo apt install python3-django
 ```
