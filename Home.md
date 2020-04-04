@@ -85,17 +85,21 @@ sudo apt update
 sudo apt install mysql-workbench
 ```
 
-## Start Django server
+##installing and configuring Django server
+```
+sudo apt install python3-django
+```
+### Start Django server
 ```
 python manage.py runserver 0.0.0.0:8000
 ```
 
-## Apply migrations to enable authentication
+### Apply migrations to enable authentication
 
 ```
 python3 manage.py migrate
 ```
-## Create superuser
+### Create superuser
 
 ```
 python3 manage.py createsuperuser
