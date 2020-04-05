@@ -68,9 +68,6 @@ CREATE USER 'f3f_ctrl'@'localhost' IDENTIFIED BY 'F3FCtrl';
 source <path_to_F3FChrono_project>/setup/DatabaseStructureAndData.sql;
 UPDATE `f3f_chrono`.`event` SET `name`='F3F Puy de Manse / Faisses 2019' WHERE `event_id`='1';
 UPDATE f3f_chrono.round SET valid=1 WHERE event_id=1 AND round_number<=20;
-ALTER TABLE `f3f_chrono`.`chrono` ADD COLUMN `mean_wind_speed` DOUBLE NULL AFTER `max_wind_speed`;
-ALTER TABLE f3f_chrono.event ADD COLUMN bib_start INT NULL DEFAULT 0 AFTER max_interruption_time, ADD COLUMN flights_before_refly INT NULL DEFAULT 5 AFTER bib_start;
-ALTER TABLE f3f_chrono.event ADD COLUMN dayduration INT NULL DEFAULT 1 AFTER flights_before_refly;
 GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE, LOCK TABLES ON f3f_chrono.* TO f3f_ctrl@localhost;
 exit;
 ```
