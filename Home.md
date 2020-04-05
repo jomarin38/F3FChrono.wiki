@@ -96,13 +96,32 @@ pip3 install Django
 python manage.py runserver 0.0.0.0:8000
 ```
 
-### Apply migrations to enable authentication
+# Create Django user to be able to access management views
+
+## Apply migrations to enable authentication
 
 ```
 python3 manage.py migrate
 ```
-### Create superuser
+## Create superuser
 
 ```
 python3 manage.py createsuperuser
 ```
+
+## Create Django user
+
+In all following lines, <webserver_ip> has to be replaced by your actual webserver ipn which is displayed in settings screen of F3FChrono program.
+
+In a web browser, connect to following URL :
+
+http://<webserver_ip>:8000/admin
+
+Log in to Django administration page using Django admin credentials
+
+Using, the interface, create a new user.
+
+## Access to F3F Chrono administrative pages
+
+go to following URL :
+http://<webserver_ip>:8000/administrator
