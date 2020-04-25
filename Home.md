@@ -47,6 +47,10 @@ Basically the steps are (more detailled desciption for each steps to come below)
 * Grant DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE privileges to user f3f_ctrl on f3f_chrono schema
 * Run one of the scripts located in F3FChrono/setup depending if you want to create only database structure or structure with a preloaded Event
 
+If you are planning to run the webserver on a separate server, then you should activate remote access to your database :
+
+Open `/etc/mysql/mariadb.conf.d/50-client.cnf` and comment the line `bind-address           = 127.0.0.1`
+
 I plan to create a script to to the 4 last points automatically but for the moment they must be done manually.
 
 ## Installing and configuring MariaDB
