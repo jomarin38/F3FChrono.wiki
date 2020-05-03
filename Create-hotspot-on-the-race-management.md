@@ -24,7 +24,7 @@ sudo service dhcpcd restart
 Configuring dhcp server
 ```
 sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig
-sudo nano /etc/dnsmasq.conf```
+sudo nano /etc/dnsmasq.conf
 ```
 Adding informations below and save file
 ```
