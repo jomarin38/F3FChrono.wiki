@@ -39,7 +39,7 @@ sudo apt-get install pulseaudio
 
 # How to install festival Text to Speech 
 ```
-sudo apt-get install festival
+pip3 install pyttsx3
 ```
 # How to setup database
 
