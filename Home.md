@@ -37,7 +37,7 @@ sudo apt-get install python3-pyqt5.qtmultimedia
 sudo apt-get install pulseaudio
 ```
 
-# How to install festival component Text to Speech 
+# How to install festival Text to Speech 
 ```
 sudo apt-get install festival
 ```
