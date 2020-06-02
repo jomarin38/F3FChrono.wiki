@@ -1,6 +1,6 @@
 # Features
 
-![](https://www.dropbox.com/s/ejzqi7c4bw6zvrp/Race%20management%20Architecture.png)
+![](https://previews.dropbox.com/p/thumb/AA2rycxhMp0gIF_xcAwKcZPdN-kRQsaj5PjXAE4C4tCA3Jna_Udv49348u2STsnHv5s1pYIr1JHtL1IzFF2vKoU7rVcWekPxzxYN7yWsc5D9M_tIVrPdp01PHzn9bNcgYLeo1UGelYX-eIrdHIBa4x0GHpDRm7qWE0-LhQVeBtOZymoAvjjiIaihei260dfLqLkgrtfCeWUriEI2Zn9jlA23lNQ6yUhXg3_V8Vj2omHXF5bx4bKWJmecTON1Z3KscBpiN0iwV6sOwBMb1Zg3Fh3U_9otw3c9w7gy5j1O2aogSDYJHsgQj_UNTTfJZClD7Ji9HJUhydLbK6aGZmJuRoSCKr5TD0V0B7bBydq0nPV9ww/p.png?fv_content=true&size_mode=5)
 
 # Global architecture
 
