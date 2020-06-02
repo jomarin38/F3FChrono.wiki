@@ -2,4 +2,4 @@
 
 # Global architecture
 
-![](https://www.dropbox.com/s/wwzntlwck1ub4mu/Race%20management%20Architecture.png?dl=0)
+![toto](https://www.dropbox.com/s/wwzntlwck1ub4mu/Race%20management%20Architecture.png?dl=0)
