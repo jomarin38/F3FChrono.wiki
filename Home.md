@@ -15,5 +15,7 @@ Welcome to the F3FChrono wiki!
 
 # Raspberry installation instructions
 
+https://github.com/jomarin38/F3FChrono/wiki/Raspberry-installation
+
 # Webserver
 
