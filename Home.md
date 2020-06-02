@@ -1,135 +1,19 @@
 Welcome to the F3FChrono wiki!
 
-# How to emulate GPIO in python to be able to run the code on a normal computer (not a raspberry Pi)
-
-The idea is to install a fake library called RPi which will emulate the raspbery GPIO library.
-The code was found here : http://raspberry-python.blogspot.com/2013/01/rpigpio-limposteur.html
-
-To make it easier to use, I packaged it into a library. Follow following steps to install and use it : 
-
-* Download wheel package using following link (just download the whl file, don't try to extract it) : https://drive.google.com/open?id=1a3tOS5hngeumXQ20y4QtE4Z1eFMvEXYM
-* Open a command prompt, move to the directory where you downloaded the whl file and install it using pip : 
-   `pip install RPi-0.1-py3-none-any.whl`
-
-# How to install numpy, scipy and pandas on Raspbian
-
-On raspbian, numpy, scipy and pandas should not be installed using pip3 because compilation of scipy is very likely to fail because of the lack of memory.
-
-First of all, uninstall all versions of numpy, scipy and pandas :
-```
-pip3 uninstall pandas
-pip3 uninstall scipy
-pip3 uninstall numpy
-```
-
-Then, install following packages :
-```
-sudo apt-get install libatlas-base-dev
-sudo apt-get install python3-numpy python3-scipy python3-pandas
-```
-
-# How to install PyQt5 on Raspbian
-
-```
-sudo apt-get update
-sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
-sudo apt-get install python3-pyqt5.qtmultimedia
-sudo apt-get install pulseaudio
-```
-
-# How to install festival Text to Speech 
-```
-pip3 install pyttsx3
-```
-# How to setup database
-
-Basically the steps are (more detailled desciption for each steps to come below) :
-* Install MariaDB (or MySQL) if not already installed
-* Optional : install Mysql Workbench
-* Create a mysql schema named f3f_chrono
-* Create a mysql user named f3f_ctrl with password F3FCtrl
-* Grant DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE privileges to user f3f_ctrl on f3f_chrono schema
-* Run one of the scripts located in F3FChrono/setup depending if you want to create only database structure or structure with a preloaded Event
-
-If you are planning to run the webserver on a separate server, then you should activate remote access to your database :
-
-Open `/etc/mysql/mariadb.conf.d/50-client.cnf` and comment the line `bind-address           = 127.0.0.1`
-
-I plan to create a script to to the 4 last points automatically but for the moment they must be done manually.
-
-## Installing and configuring MariaDB
-
-### On Ubuntu or Raspbian
-
-```
-sudo apt update
-sudo apt install mariadb-server
-```
-In command line type :
-
-```
-sudo mysql -u root
-```
-In the mysql prompt :
-```
-CREATE USER 'f3f_ctrl'@'localhost' IDENTIFIED BY 'F3FCtrl';
-source <path_to_F3FChrono_project>/setup/DatabaseStructureAndData.sql;
-UPDATE `f3f_chrono`.`event` SET `name`='F3F Puy de Manse / Faisses 2019' WHERE `event_id`='1';
-UPDATE f3f_chrono.round SET valid=1 WHERE event_id=1 AND round_number<=20;
-GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE, LOCK TABLES ON f3f_chrono.* TO f3f_ctrl@localhost;
-exit;
-```
-Starting mysql service :
-```
-sudo service mysql start
-```
+# Features
 
 
-## Install Mysql Workbench to perform database configuration easily
+# Global architecture
 
-### On Ubuntu
+![image](https://github.com/jomarin38/F3FChrono/blob/master/doc/Race%20management%20Architecture.png)
 
-```
-sudo apt update
-sudo apt install mysql-workbench
-```
+# 3D printed parts
+[RaceManagement case bottom](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case.stl)
 
-## installing and configuring Django server
-```
-pip3 install Django
-'Install Django V1 sudo apt install python3-django
-```
-### Start Django server
-```
-python manage.py runserver 0.0.0.0:8000
-```
+# Electronic
+[PiHat](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/PICamHat.pdf)
 
-# Create Django user to be able to access management views
+# Raspberry installation instructions
 
-## Apply migrations to enable authentication
+# Webserver
 
-```
-python3 manage.py migrate
-```
-## Create superuser
-
-```
-python3 manage.py createsuperuser
-```
-
-## Create Django user
-
-In all following lines, <webserver_ip> has to be replaced by your actual webserver ipn which is displayed in settings screen of F3FChrono program.
-
-In a web browser, connect to following URL :
-
-http://<webserver_ip>:8000/admin
-
-Log in to Django administration page using Django admin credentials
-
-Using, the interface, create a new user.
-
-## Access to F3F Chrono administrative pages
-
-go to following URL :
-http://<webserver_ip>:8000/administrator
