@@ -4,4 +4,4 @@
 
 # Global architecture
 
-![toto](https://www.dropbox.com/s/wwzntlwck1ub4mu/Race%20management%20Architecture.png?dl=0)
+![toto](https://github.com/jomarin38/F3FChrono/issues/112#issue-629449558)
