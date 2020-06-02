@@ -7,17 +7,22 @@ Welcome to the F3FChrono wiki!
 
 ![image](https://github.com/jomarin38/F3FChrono/blob/master/doc/Race%20management%20Architecture.png)
 
-# Webserver description
+# How to use it
 
-# Chrono graphical user interface description
+## Webserver description
 
-# 3D printed parts
+## Chrono graphical user interface description
+
+
+# How to build it
+
+## 3D printed parts
 [RaceManagement case bottom](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case.stl)
 
-# Electronic
+## Electronic
 [PiHat](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/PICamHat.pdf)
 
-# Raspberry installation instructions
+## Raspberry installation instructions
 
 https://github.com/jomarin38/F3FChrono/wiki/Raspberry-installation
 
