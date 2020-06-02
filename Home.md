@@ -16,4 +16,5 @@ Welcome to the F3FChrono wiki!
 
 # How to build it
 
+[Build instructions](https://github.com/jomarin38/F3FChrono/wiki/How-to-build-it)
 
