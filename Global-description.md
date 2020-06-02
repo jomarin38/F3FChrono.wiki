@@ -8,5 +8,6 @@
 # 3D printed parts
 
 # Electronic
+[Electronic](https://github.com/jomarin38/F3FChrono/tree/master/doc/Schematic%20design)
 
 # Raspberry installation instructions
