@@ -30,6 +30,8 @@ The timing system it self if done using an arduino nano. Wired buttons as well a
 
 The case is 3D printed and stl files are available in this wiki.
 
+Power supply is provided by an external battery pack  (5.5V-26V if you are using the UBEC provided in the BOM).
+
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseFront.JPG)
 
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseBack.JPG)
