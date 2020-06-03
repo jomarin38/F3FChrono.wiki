@@ -17,12 +17,16 @@ It can be used in contest mode or in training mode
 * Advanced F3F competition management tasks are done through admin pages on the local webserver 
 * Import / export of an event from / to F3X Vault
 
+Click on the image below to view it in action :
 [![Contest mode video](https://img.youtube.com/vi/ne2QhDw8Fm8/0.jpg)](https://www.youtube.com/watch?v=ne2QhDw8Fm8)
 
 ## F3F training mode
 
 When used in training mode, the device will announce the time of the last 10 bases done every 4 bases.
 For the moment, flights logs in training mode are not stored in the database.
+
+Click on the image below to view it in action :
+[![Contest mode video](https://img.youtube.com/vi/f8rWGvN-j7Q/0.jpg)](https://www.youtube.com/watch?v=f8rWGvN-j7Q)
 
 ## Main technical specifications
 
