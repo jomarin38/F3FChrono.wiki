@@ -5,6 +5,7 @@ Welcome to the F3FChrono wiki!
 This F3F chronometer and race management device has following functionalities :
 * Graphical user interface on IPS color touchscreen (currently available in English or French)
 * Can be used with base judges using regular "wired" buttons as well as automatic detection devices such as the picamtracker or both at the same time
+* The source code as well as all technical specifications used to build it are released under GPL v3 license.
 
 It can be used in F3F competition mode or in F3F training mode
 
