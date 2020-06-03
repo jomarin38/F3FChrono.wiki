@@ -32,6 +32,8 @@ The case is 3D printed and stl files are available in this wiki.
 
 Power supply is provided by an external battery pack  (5.5V-26V if you are using the UBEC provided in the BOM).
 
+If you plan to use it with wireless buttons or automatic base detectors or to use the webserver, you will need to plug an external high power wifi dongle. It is recommended to place the wifi antenna as high as possible.
+
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseFront.JPG)
 
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseBack.JPG)
@@ -52,13 +54,17 @@ This project is still under development. The two main features that should be av
 
 # How to use it
 
+## Connect to the Wifi local network
+
+
 ## Create a new event
 There are 2 ways to create a new event in the system : from F3XVault or from csv
 
 ### Create an event by downloading it from F3XVault
 This is the prefered method for a real competition. This is the only method which enables the "export to F3XVault" functionality.
 
-
+* Make sure you have enabled the webserver option in the configuration
+* From the configuration screen
 
 ### Create an event from csv file
 
