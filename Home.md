@@ -55,7 +55,11 @@ This project is still under development. The two main features that should be av
 # How to use it
 
 ## Connect to the Wifi local network
-
+If an external wifi dongle is connected to the USB port of the raspberry, you should be able to connect to following wifi network :
+```
+SSID : F3FCtrl
+password : F3FPassword
+``` 
 
 ## Create a new event
 There are 2 ways to create a new event in the system : from F3XVault or from csv
