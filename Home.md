@@ -20,9 +20,11 @@ When used in training mode, the device will announce the time of the last 10 bas
 
 ## Main technical specifications
 
-The device is base on a Raspberry Pi 3B+ which handle the graphical user interface as well as the database and the webserver. The timing system it self if done using an arduino nano. Wired buttons as well as the buzzer are plugged directly on the arduino device of reduce any latency as much as possible in competition mode.
+The device is based on a Raspberry Pi 3B+ which handle the graphical user interface as well as the database and the webserver. The timing system it self if done using an arduino nano. Wired buttons as well as the buzzer are plugged directly on the arduino device of reduce any latency as much as possible in competition mode.
 The case is 3D printed and stl files are available in this wiki.
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseFront.JPG)
 
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseBack.JPG)
 
 ## Future steps
 
