@@ -38,6 +38,8 @@ If you plan to use it with wireless buttons or automatic base detectors or to us
 
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseBack.JPG)
 
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoGlobalView.JPG)
+
 ## Current status
 
 At the moment, the device has been tested on few slopes during training sessions in both training and competition mode. However it has not be used during a real competition event yet.
