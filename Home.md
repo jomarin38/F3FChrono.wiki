@@ -7,15 +7,17 @@ This F3F chronometer and race management device has following functionalities :
 * Graphical user interface on IPS color touchscreen (currently available in English or French) for race management
 * The source code as well as all technical specifications used to build it are released under GPL v3 license.
 
-It can be used in F3F competition mode or in F3F training mode
+It can be used in contest mode or in training mode
 
-## F3F competition mode
+## F3F contest mode
 
 * Vocal announcement of countdowns and final flight time (currently available in English or French)
 * Automatic storage of flight times and penalties in integrated database
 * Integrated local webserver publishing the rankings of an event live on a local wifi network on the slope
 * Advanced F3F competition management tasks are done through admin pages on the local webserver 
 * Import / export of an event from / to F3X Vault
+
+[![Contest mode video](https://img.youtube.com/vi/ne2QhDw8Fm8/0.jpg)](https://www.youtube.com/watch?v=ne2QhDw8Fm8)
 
 ## F3F training mode
 
