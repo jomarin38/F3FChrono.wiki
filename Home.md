@@ -3,8 +3,8 @@ Welcome to the F3FChrono wiki!
 # Features
 
 This F3F chronometer and race management device has following functionalities :
-* Graphical user interface on IPS color touchscreen (currently available in English or French)
 * Can be used with base judges using regular "wired" buttons as well as automatic detection devices such as the picamtracker or both at the same time
+* Graphical user interface on IPS color touchscreen (currently available in English or French) for race management
 * The source code as well as all technical specifications used to build it are released under GPL v3 license.
 
 It can be used in F3F competition mode or in F3F training mode
@@ -20,6 +20,7 @@ It can be used in F3F competition mode or in F3F training mode
 ## F3F training mode
 
 When used in training mode, the device will announce the time of the last 10 bases done every 4 bases.
+For the moment, flights logs in training mode are not stored in the database.
 
 ## Main technical specifications
 
@@ -33,9 +34,14 @@ The case is 3D printed and stl files are available in this wiki.
 
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/chronoCaseBack.JPG)
 
+## Current status
+
+At the moment, the device has been tested on few slopes during training sessions in both training and competition mode. However it has not be used during a real competition event yet.
+
 ## Future steps
 
-* Interface with weather station
+This project is still under development. The two main features that should be available soon are :
+* Interface with weather station to get wind statistics
 * Group scoring handling
 
 # Global architecture
@@ -43,6 +49,16 @@ The case is 3D printed and stl files are available in this wiki.
 ![image](https://github.com/jomarin38/F3FChrono/blob/master/doc/Race%20management%20Architecture.png)
 
 # How to use it
+
+## Create a new event
+There are 2 ways to create a new event in the system : from F3XVault or from csv
+
+### Create an event by downloading it from F3XVault
+This is the prefered method for a real competition. This is the only method which enables the "export to F3XVault" functionality.
+
+
+
+### Create an event from csv file
 
 ## Webserver description
 
