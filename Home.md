@@ -36,7 +36,7 @@ The timing system it self if done using an arduino nano. Wired buttons as well a
 
 The case is 3D printed and stl files are available in this wiki.
 
-Power supply is provided by an external battery pack  (5.5V-26V if you are using the UBEC provided in the BOM).
+Power supply is provided by an external battery pack  (5.5V-13V).
 
 If you plan to use it with wireless buttons or automatic base detectors or to use the webserver, you will need to plug an external high power wifi dongle. It is recommended to place the wifi antenna as high as possible.
 
