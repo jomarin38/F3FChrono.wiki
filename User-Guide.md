@@ -23,6 +23,17 @@ This is the preferred method for a real competition. This is the only method whi
 
 ### Create an event from csv file
 
+It is possible to create an event from scratch. In this case, you will need to provide the pilots name using a comma separated csv file following below format :
+
+```
+Pilot1_name, Pilot1_firstname
+Pilot2_name, Pilot2_firstname
+Pilot3_name, Pilot3_firstname
+Pilot4_name, Pilot4_firstname
+```
+**WARNING :** If you create an event using a csv file, you will not be able to export the event to F3XVault
+
+
 ## Webserver description
 
 ## Chrono graphical user interface description
