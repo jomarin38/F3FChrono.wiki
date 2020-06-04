@@ -52,7 +52,7 @@ At the moment, the device has been tested on few slopes during training sessions
 
 ## Future steps
 
-This project is still under development. The two main features that should be available soon are :
+This project is still under development. The main features that should be available soon are :
 * Interface with weather station to get wind statistics
 * Group scoring handling
 * Wireless button to be able to control the unit while flying
