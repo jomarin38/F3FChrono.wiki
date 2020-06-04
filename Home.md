@@ -32,7 +32,7 @@ Click on the image below to view it in action :
 
 The device is based on a Raspberry Pi 3B+ which handle the graphical user interface as well as the database and the webserver. 
 
-The timing system it self if done using an arduino nano. Wired buttons as well as the buzzer are plugged directly on the arduino device of reduce any latency as much as possible in competition mode.
+The timing system it self is done using an arduino nano. Wired buttons as well as the buzzer are plugged directly on the arduino device of reduce any latency as much as possible in competition mode.
 
 The case is 3D printed and stl files are available in this wiki.
 
