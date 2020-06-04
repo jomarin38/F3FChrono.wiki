@@ -63,8 +63,7 @@ This project is still under development. The main features that should be availa
 
 # How to use it
 
-
-
+You can find instructions to use it in the [user guide](https://github.com/jomarin38/F3FChrono/wiki/User-Guide)
 
 # How to build it
 
