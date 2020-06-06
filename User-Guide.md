@@ -1,5 +1,8 @@
 WORK IN PROGRESS
 
+
+# Webserver description
+
 ## Connect to the Wifi local network
 If an external wifi dongle is connected to the USB port of the raspberry, you should be able to connect to following wifi network :
 ```
@@ -33,7 +36,4 @@ Pilot4_name, Pilot4_firstname
 ```
 **WARNING :** If you create an event using a csv file, you will not be able to export the event to F3XVault
 
-
-## Webserver description
-
-## Chrono graphical user interface description
+# Chrono graphical user interface description
