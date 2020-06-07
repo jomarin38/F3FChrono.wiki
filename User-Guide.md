@@ -1,5 +1,9 @@
 WORK IN PROGRESS
 
+# Chrono graphical user interface description
+
+![GUI documentation](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/gui/guiDocumentation.png)
+
 
 # Webserver description
 
@@ -35,5 +39,3 @@ Pilot3_name, Pilot3_firstname
 Pilot4_name, Pilot4_firstname
 ```
 **WARNING :** If you create an event using a csv file, you will not be able to export the event to F3XVault
-
-# Chrono graphical user interface description
