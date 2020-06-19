@@ -8,8 +8,8 @@ WORK IN PROGRESS
 
 # Raspberry installation instructions
 ## sdcard image
-You can download image file for your rpi3 sdcard :
-https://drive.google.com/file/d/1FLcy1Y1mvfvYb9k6zpmPrH76s1PZwS27/view?usp=sharing
+You can download [image file](https://drive.google.com/file/d/1FLcy1Y1mvfvYb9k6zpmPrH76s1PZwS27/view?usp=sharing) for your rpi3 sdcard :
+
 
 Note : 
 * disable console mode in file config.txt
