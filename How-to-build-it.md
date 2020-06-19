@@ -1,7 +1,23 @@
 WORK IN PROGRESS
 
 # 3D printed parts
-[RaceManagement case bottom](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case.stl)
+## race management
+[case bottom](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case.stl)
+[case side](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case side.stl)
+[case top](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case top.stl)
+[display support 1](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display support-1.stl)
+[display support 2](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display support-2.stl)
+[LightCover](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/LightCover.stl)
+[Multiplex plug holder for buzzer connexion](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/multiplexPlugHolder)
+
+Note :
+* you must realize thread with tap on each hole for the complete assembly with screws.
+
+[PhotStand adaptor example](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/adaptorForPhotoStand)
+
+
+##battery case
+
 
 # Electronic
 [PiHat](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/PICamHat.pdf)
