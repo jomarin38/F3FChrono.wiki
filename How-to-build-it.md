@@ -9,6 +9,7 @@ All parts can be printed in pla or petg with standard settings except when speci
 
 ## race management
 the race management case is constituted in 3 parts with 2 display supports and a light cover.
+
 [case bottom](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case.stl)
 
 [case side](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case%20side.stl)
@@ -21,8 +22,7 @@ the race management case is constituted in 3 parts with 2 display supports and a
 
 [Light cover](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/LightCover.stl)
 
-Note :
-* it's better to realize threads with tap on each holes for the complete assembly with screws.
+Note : it's better to realize threads with tap on each holes for the complete assembly with screws.
 
 [PhotStand adaptor example](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/adaptorForPhotoStand)
 
@@ -34,8 +34,7 @@ Buzzer case is constitued on 2 parts.
 
 [case side](https://github.com/jomarin38/F3FChrono/blob/master/case/buzzer/Side%20buzzer%20case.stl)
 
-Note :
-* a swith allow to activate one or two buzzers.
+Note : a switch allow to activate one or two buzzers.
 
 ## battery case
 
@@ -47,8 +46,7 @@ Note :
 
 [hex cell x2](https://github.com/jomarin38/F3FChrono/blob/master/case/batteryCase/hex_cellx2.stl)
 
-Note : 
-* Hex cell can be changed with scad file available in the same reposetory
+Note : Hex cell can be changed with scad file available in the same folder
 
 ## base button
 
@@ -57,8 +55,11 @@ Note :
 [part2](https://github.com/jomarin38/F3FChrono/blob/master/case/wiredButtons/Btn%20base%20case%20-%20part2.stl)
 
 # schematic
+
 [PiHat](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/PICamHat.pdf)
+
 [buzzer card](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/Buzzer%20110db.pdf)
+
 [base button](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/base%20button.pdf)
 
 
