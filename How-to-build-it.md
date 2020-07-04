@@ -5,31 +5,62 @@ WORK IN PROGRESS
 Before beginning the assembly, it's interesting to read this pdf.
 
 # 3D printed parts
-## race management
+All parts can be printed in pla or petg with standard settings except when specified.
 
+## race management
+the race management case is constituted in 3 parts with 2 display supports and a light cover.
 [case bottom](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case.stl)
 
 [case side](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case%20side.stl)
 
-[case display support1](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display%20support-1.stl)
-
-[case display support1](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display%20support-2.stl)
-
 [case top](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Case%20top.stl)
+
+[display support1](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display%20support-1.stl)
+
+[display support1](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display%20support-2.stl)
 
 [Light cover](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/LightCover.stl)
 
 Note :
-* you must realize threads with tap on each holes for the complete assembly with screws.
+* it's better to realize threads with tap on each holes for the complete assembly with screws.
 
 [PhotStand adaptor example](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/adaptorForPhotoStand)
 
+## Buzzer
+
+Buzzer case is constitued on 2 parts.
+
+[case bottom](https://github.com/jomarin38/F3FChrono/blob/master/case/buzzer/bottom%20buzzer%20case.stl)
+
+[case side](https://github.com/jomarin38/F3FChrono/blob/master/case/buzzer/Side%20buzzer%20case.stl)
+
+Note :
+* a swith allow to activate one or two buzzers.
 
 ## battery case
 
+[part1](https://github.com/jomarin38/F3FChrono/blob/master/case/batteryCase/batteryCase-part1.stl)
 
-# Electronic
+[part2](https://github.com/jomarin38/F3FChrono/blob/master/case/batteryCase/batteryCase-part2.stl)
+
+[part3 flex](https://github.com/jomarin38/F3FChrono/blob/master/case/batteryCase/batteryCase-part3-FLEX.stl)
+
+[hex cell x2](https://github.com/jomarin38/F3FChrono/blob/master/case/batteryCase/hex_cellx2.stl)
+
+Note : 
+* Hex cell can be changed with scad file available in the same reposetory
+
+## base button
+
+[part1](https://github.com/jomarin38/F3FChrono/blob/master/case/wiredButtons/Btn%20base%20case%20-%20part1.stl)
+
+[part2](https://github.com/jomarin38/F3FChrono/blob/master/case/wiredButtons/Btn%20base%20case%20-%20part2.stl)
+
+# schematic
 [PiHat](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/PICamHat.pdf)
+[buzzer card](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/Buzzer%20110db.pdf)
+[base button](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/base%20button.pdf)
+
 
 # Raspberry installation instructions
 ## sdcard image
