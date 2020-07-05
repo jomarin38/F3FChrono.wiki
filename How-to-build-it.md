@@ -70,6 +70,9 @@ You can download [image file](https://drive.google.com/file/d/1FLcy1Y1mvfvYb9k6z
 Note : 
 * disable console mode on RS232 line in file cmdline.txt `sudo nano /boot/cmdline.txt`
 * and if you use shortcut batch on desktop to switch between HDMI or 3.5" touch panel, you must do the same things `nano /Documents/LCD-show/cmdline.txt`
+* software version is not the last one. it's necessary to update with github `cd Documents/F3FChrono
+git fetch
+git pull`
 
 ## manually installation
 You can install and configure software step by step :
