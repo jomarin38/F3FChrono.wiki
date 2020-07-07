@@ -6,6 +6,8 @@ Before beginning the assembly, it's interesting to read this pdf.
 
 # 3D printed parts
 All parts can be printed in pla or petg with standard settings except when specified.
+Stl files are available in this github repo :
+https://github.com/jomarin38/F3FChrono/tree/master/case
 
 ## race management
 the race management case is constituted in 3 parts with 2 display supports and a light cover.
@@ -54,11 +56,17 @@ Note : Hex cell can be changed with scad file available in the same folder
 
 [part2](https://github.com/jomarin38/F3FChrono/blob/master/case/wiredButtons/Btn%20base%20case%20-%20part2.stl)
 
-# schematic
+# Wiring instructions
+
+## Chrono case
 
 [PiHat](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/PICamHat.pdf)
 
+## Buzzer case
+
 [buzzer card](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/Buzzer%20110db.pdf)
+
+## Base buttons
 
 [base button](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/base%20button.pdf)
 
