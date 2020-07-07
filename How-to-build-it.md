@@ -18,7 +18,7 @@ the race management case is constituted in 3 parts with 2 display supports and a
 
 [display support1](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display%20support-1.stl)
 
-[display support1](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display%20support-2.stl)
+[display support2](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/Display%20support-2.stl)
 
 [Light cover](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/LightCover.stl)
 
