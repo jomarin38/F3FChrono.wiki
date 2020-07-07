@@ -24,7 +24,7 @@ the race management case is constituted in 3 parts with 2 display supports and a
 
 Note : it's better to realize threads with tap on each holes for the complete assembly with screws.
 
-[PhotStand adaptor example](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/adaptorForPhotoStand)
+[PhotStand adaptor example](https://github.com/jomarin38/F3FChrono/blob/master/case/chrono/adaptorForPhotoStand.stl)
 
 ## Buzzer
 
@@ -70,7 +70,7 @@ You can download [image file](https://drive.google.com/file/d/1FLcy1Y1mvfvYb9k6z
 Note : 
 * disable console mode on RS232 line in file cmdline.txt `sudo nano /boot/cmdline.txt`
 * and if you use shortcut batch on desktop to switch between HDMI or 3.5" touch panel, you must do the same things `nano /Documents/LCD-show/cmdline.txt`
-* software version is not the last one. it's necessary to update with github. An git account is mandatory.
+* software version is not the last one. it's necessary to update with github. An github account is mandatory.
 ```
 cd Documents/F3FChrono
 git fetch
