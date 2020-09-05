@@ -51,7 +51,7 @@ Basically the steps are (more detailled desciption for each steps to come below)
 
 If you are planning to run the webserver on a separate server, then you should activate remote access to your database :
 
-Open `/etc/mysql/mariadb.conf.d/50-client.cnf` and comment the line `bind-address           = 127.0.0.1`
+Open `/etc/mysql/mariadb.conf.d/50-server.cnf` and comment the line `bind-address           = 127.0.0.1`
 
 I plan to create a script to to the 4 last points automatically but for the moment they must be done manually.
 
