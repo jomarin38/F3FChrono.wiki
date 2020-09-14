@@ -54,7 +54,33 @@ From the main page of the administrative web application, click on the event you
 
 ### Export an event to f3xvault
 
+An event can be exported to f3xvault either round by round or the full event in one click.
 
+#### Export the full event to f3xvault in one click
+
+You will find the button near the top of the event management page.
+You can redo the process even if some rounds have already been exported to f3xvault. Existing rounds will be replaced by the one you have locally if they have the same round number.
+
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/export_event_f3xvault.JPG)
+
+#### Export the full event to f3xvault in one click
+
+To export a single round to f3xvault scroll to the round list at the bottom of the page and click the appropriate button.
+
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/export-round-f3xvault.JPG)
 
 ### Export a round to csv
 
+You can export a single round to csv format, including indermediate times. Scroll to the round list at the bottom of the page and click the appropriate button.
+
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/export-round-csv.JPG)
+
+## Correct times
+
+Sometimes it can be needed to correct times recorded in the device. For example if the time was incorrectly set to another person. Or if penalty has to be cancelled or a pilot has to refly because of a successful protest.
+
+This can be done in the round page of the administrator web application.
+
+Remark : To change the registered time for a pilot, you have to first give him a 0, then set him a new time.
+
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/set-time-manually.JPG)
