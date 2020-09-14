@@ -46,3 +46,15 @@ In the contest creation page, scroll down to the "Create an event from CSV secti
 Fill all the fields and upload your csv file.
 
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/createEvent-CSV.JPG)
+
+## Export an event
+
+From the main page of the administrative web application, click on the event you want to manage
+![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/manage-event.JPG)
+
+### Export an event to f3xvault
+
+
+
+### Export a round to csv
+
