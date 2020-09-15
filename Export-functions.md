@@ -1,4 +1,7 @@
 From the main page of the administrative web application, click on the event you want to manage
+<kbd>
+  <img src="https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/manage-event.JPG">
+</kbd>
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/manage-event.JPG)
 
 ### Export an event to f3xvault
