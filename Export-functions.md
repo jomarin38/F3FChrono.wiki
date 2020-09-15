@@ -12,7 +12,7 @@ You can redo the process even if some rounds have already been exported to f3xva
 
 ![](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/web/export_event_f3xvault.JPG)
 
-#### Export the full event to f3xvault in one click
+#### Export a single round to f3xvault
 
 To export a single round to f3xvault scroll to the round list at the bottom of the page and click the appropriate button.
 
