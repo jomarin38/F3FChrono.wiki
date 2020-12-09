@@ -48,14 +48,12 @@ If you plan to use it with wireless buttons or automatic base detectors or to us
 
 ## Current status
 
-At the moment, the device has been tested on few slopes during training sessions in both training and competition mode. However it has not be used during a real competition event yet.
+At the moment, the device has been tested on few slopes during training sessions in both training and competition mode. 
+It has also been used during few competitions in 2020 and especially the F3F french championships.
 
 ## Future steps
 
-This project is still under development. The main features that should be available soon are :
-* Interface with weather station to get wind statistics
-* Group scoring handling
-* Wireless button to be able to control the unit while flying
+We are currently working on a v2 version which should be more compact. V1 and V2 versions will be fully compatible. The change in only in the case and wiring.
 
 # Global architecture
 
