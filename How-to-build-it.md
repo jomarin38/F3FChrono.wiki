@@ -58,17 +58,10 @@ Note : Hex cell can be changed with scad file available in the same folder
 
 # Wiring instructions
 
-## Chrono case
+Schematic file is available below :
 
 [PiHat](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/PICamHat.pdf)
 
-## Buzzer case
-
-[buzzer card](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/Buzzer%20110db.pdf)
-
-## Base buttons
-
-[base button](https://github.com/jomarin38/F3FChrono/blob/master/doc/Schematic%20design/base%20button.pdf)
 
 
 # Raspberry installation instructions
