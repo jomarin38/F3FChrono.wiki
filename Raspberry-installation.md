@@ -71,9 +71,7 @@ sudo mysql -u root
 In the mysql prompt :
 ```
 CREATE USER 'f3f_ctrl'@'localhost' IDENTIFIED BY 'F3FCtrl';
-source <path_to_F3FChrono_project>/setup/DatabaseStructureAndData.sql;
-UPDATE `f3f_chrono`.`event` SET `name`='F3F Puy de Manse / Faisses 2019' WHERE `event_id`='1';
-UPDATE f3f_chrono.round SET valid=1 WHERE event_id=1 AND round_number<=20;
+source <path_to_F3FChrono_project>/setup/F3FChronoGroupScoringStructureAndData.sql;
 GRANT DELETE, EXECUTE, INSERT, SELECT, SHOW VIEW, UPDATE, LOCK TABLES ON f3f_chrono.* TO f3f_ctrl@localhost;
 exit;
 ```
