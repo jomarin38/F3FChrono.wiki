@@ -130,6 +130,46 @@ go to following URL :
 http://<webserver_ip>:8000/administrator
 
 # To finish installation correctly : 
+## HotSpot configuration
 It's necessary to create [hotspot](https://github.com/jomarin38/F3FChrono/wiki/Create-hotspot-on-the-race-management)
 
+## display
 And install [the display driver](https://github.com/jomarin38/F3FChrono/wiki/Waveshare-Display-3.5-driver-installation#how-to-install-display-driver)
+
+## batch files on desktop
+### runchrono
+```
+cd Desktop
+nano runchrono.sh
+#in the file, add this two lines and save.
+cd /home/pi/Documents/F3FChrono
+python3 runchrono.py
+```
+Change file property
+```
+chmod +x runchrono.sh
+```
+### Display 3.5
+```
+cd Desktop
+nano display3-5.sh
+in the file, add this two lines and save.
+cd /home/pi/Documents/LCD-show
+./LCD35B-show-V2 180
+```
+Change file property
+```
+chmod +x display3-5.sh
+```
+### Display hdmi
+```
+cd Desktop
+nano displayhdmi.sh
+in the file, add this two lines and save.
+cd /home/pi/Documents/LCD-show
+./LCD-hdmi
+```
+Change file property
+```
+chmod +x displayhdmi.sh
+```
