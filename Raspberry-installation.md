@@ -173,5 +173,5 @@ Change file property
 ```
 chmod +x displayhdmi.sh
 ```
-# Connect UT363BT Anemometer
+## Connect UT363BT Anemometer
 Follow this instruction [UT363BT Install](https://github.com/jomarin38/F3FChrono/wiki/UT363BT-Anemometer#ut363bt-anemometer-software-installation)
