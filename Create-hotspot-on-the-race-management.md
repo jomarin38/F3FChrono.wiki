@@ -1,5 +1,5 @@
 # How to create hotspot
-ressources : https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md
+ressources : https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md
 apply to race management with USB dongle
 ```
 sudo apt update
