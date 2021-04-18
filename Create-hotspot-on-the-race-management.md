@@ -29,7 +29,7 @@ sudo nano /etc/dnsmasq.conf
 Adding informations below and save file
 ```
 interface=wlan1
-dhcp-range=192.168.1.1,192.168.1.10,255.255.255.0,24h
+dhcp-range=192.168.1.1,192.168.1.30,255.255.255.0,24h
 ```
 now, start dnsmasq
 ```
@@ -43,11 +43,9 @@ sudo nano /etc/hostapd/hostapd.conf
 add informations below and save file
 ```
 interface=wlan1
-driver=nl80211
 ssid=F3FCtrl
 hw_mode=g
 channel=7
-wmm_enabled=0
 macaddr_acl=0
 auth_algs=1
 ignore_broadcast_ssid=0
