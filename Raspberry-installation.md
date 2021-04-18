@@ -26,7 +26,6 @@ pip3 uninstall numpy
 
 Then, install following packages :
 ```
-sudo apt-get install libatlas-base-dev
 sudo apt-get install python3-numpy python3-scipy python3-pandas
 ```
 
