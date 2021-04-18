@@ -14,3 +14,7 @@ in the file, add this two lines and save.
 cd /home/pi/Documents/UT363BT
 ./UT363BT.sh
 ```
+Change file property
+```
+chmod +x UT363BT.sh
+```
