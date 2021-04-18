@@ -100,16 +100,6 @@ sudo apt update
 sudo apt install mysql-workbench
 ```
 
-## installing and configuring Django server
-```
-pip3 install Django
-'Install Django V1 sudo apt install python3-django
-```
-### Start Django server
-```
-python3 F3FChrono/F3FChrono/web/manage.py runserver 0.0.0.0:8000
-```
-
 # Create Django user to be able to access management views
 
 ## Apply migrations to enable authentication
