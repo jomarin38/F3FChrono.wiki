@@ -9,6 +9,10 @@ To make it easier to use, I packaged it into a library. Follow following steps t
 * Open a command prompt, move to the directory where you downloaded the whl file and install it using pip : 
    `pip install RPi-0.1-py3-none-any.whl`
 
+# Enable hardware serial interface
+On raspbian, it's necessary to enable serial for arduino link and spi for waveshare display with Raspberry Pi Configuration.
+Concerning waveshare display driver, you can use this [procedure](https://github.com/jomarin38/F3FChrono/wiki/Waveshare-Display-3.5-driver-installation).
+
 # How to install numpy, scipy and pandas on Raspbian
 
 On raspbian, numpy, scipy and pandas should not be installed using pip3 because compilation of scipy is very likely to fail because of the lack of memory.
