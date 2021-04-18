@@ -142,4 +142,5 @@ http://<webserver_ip>:8000/administrator
 
 # To finish installation correctly : 
 It's necessary to create [hotspot](https://github.com/jomarin38/F3FChrono/wiki/Create-hotspot-on-the-race-management)
+
 And install [the display driver](https://github.com/jomarin38/F3FChrono/wiki/Create-hotspot-on-the-race-management)
