@@ -38,7 +38,7 @@ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 sudo apt-get install python3-pyqt5.qtmultimedia
 sudo apt-get install pulseaudio
 ```
-# download F3FChrono repository
+# Download F3FChrono repository
 On Documents folder or your :
 ```
 git clone https://github.com/jomarin38/F3FChrono.git
@@ -107,7 +107,7 @@ pip3 install Django
 ```
 ### Start Django server
 ```
-python3 manage.py runserver 0.0.0.0:8000
+python3 F3FChrono/F3FChrono/web/manage.py runserver 0.0.0.0:8000
 ```
 
 # Create Django user to be able to access management views
@@ -115,12 +115,12 @@ python3 manage.py runserver 0.0.0.0:8000
 ## Apply migrations to enable authentication
 
 ```
-python3 manage.py migrate
+python3 F3FChrono/F3FChrono/web/manage.py migrate
 ```
 ## Create superuser
 
 ```
-python3 manage.py createsuperuser
+python3 F3FChrono/F3FChrono/web/manage.py createsuperuser
 ```
 
 ## Create Django user
