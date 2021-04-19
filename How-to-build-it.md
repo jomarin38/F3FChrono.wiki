@@ -66,7 +66,7 @@ Schematic file is available below :
 
 # Raspberry installation instructions
 ## sdcard image
-You can download [image file](https://drive.google.com/file/d/1FLcy1Y1mvfvYb9k6zpmPrH76s1PZwS27/view?usp=sharing) and copy with the right procedure following your OS ([Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)) on your raspberrypi sdcard (32GB).
+You can download [image file](https://drive.google.com/file/d/1-_ug1VTJmWohq1Na4d2tMK7JlSBaLC8q/view?usp=sharing) and copy with the right procedure following your OS ([Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)) on your raspberrypi sdcard (32GB).
 
 Note : 
 * disable console mode on RS232 line in file cmdline.txt `sudo nano /boot/cmdline.txt`
