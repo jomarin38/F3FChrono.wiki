@@ -4,8 +4,7 @@ all informations here : https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)
 it work for LCD 3.5 type B V2
 ```
 git clone https://github.com/waveshare/LCD-show.git
-cd LCD
--show
+cd LCD-show
 chmod +x LCD35B-show-V2 'only the first time
 
 ```
