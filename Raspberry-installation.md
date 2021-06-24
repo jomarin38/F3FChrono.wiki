@@ -40,6 +40,12 @@ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 sudo apt-get install python3-pyqt5.qtmultimedia
 sudo apt-get install pulseaudio
 ```
+If sound is not working, start pulseaudio as a service running following command:
+
+```
+systemctl --user start pulseaudio.service
+```
+
 # Download F3FChrono repository
 On Documents folder or your :
 ```
