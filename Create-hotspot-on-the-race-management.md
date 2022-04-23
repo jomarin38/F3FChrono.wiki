@@ -73,3 +73,7 @@ check status to ensure they are active and running
 sudo systemctl status hostapd
 sudo systemctl status dnsmasq
 ```
+
+# How install driver for TPLink AC1300 - Archer TU3
+this wifi dongle working in Access point mode.
+you can compile driver with procedure available on this link https://github.com/fastoe/RTL8812BU_for_Raspbian
