@@ -16,6 +16,16 @@ On raspbian, it's necessary to enable serial for arduino link and spi for wavesh
 
 Concerning waveshare display driver, you can use this [procedure](https://github.com/jomarin38/F3FChrono/wiki/Waveshare-Display-3.5-driver-installation).
 
+# Fix connection with arduino nano on ubuntu 22.04 
+
+On ubuntu 22.04, it seems that /dev/USB0 port is in conflict with brltty
+
+```
+sudo apt remove brltty
+```
+
+source : https://forum.manjaro.org/t/cant-connect-serial-port-error-ch341-uart-disconnected-from-ttyusb0/87208
+
 # How to install numpy, scipy and pandas on Raspbian
 
 On raspbian, numpy, scipy and pandas should not be installed using pip3 because compilation of scipy is very likely to fail because of the lack of memory.
