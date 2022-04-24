@@ -107,6 +107,14 @@ sudo service mysql start
 sudo apt update
 sudo apt install mysql-workbench
 ```
+### On Ubuntu 22.04
+
+```
+sudo snap install mysql-workbench-community
+sudo snap connect mysql-workbench-community:password-manager-service
+sudo snap connect mysql-workbench-community:ssh-keys
+```
+
 
 # Create Django user to be able to access management views
 
