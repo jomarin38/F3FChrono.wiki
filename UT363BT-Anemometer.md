@@ -12,7 +12,7 @@ cd Desktop
 nano UT363BT.sh
 in the file, add this two lines and save.
 cd /home/pi/Documents/UT363BT
-python3 UT363BT.py
+python3 UT363BT.py display
 ```
 Change file property
 ```
