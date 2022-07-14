@@ -16,6 +16,9 @@ On raspbian, it's necessary to enable serial for arduino link and spi for wavesh
 
 Concerning waveshare display driver, you can use this [procedure](https://github.com/jomarin38/F3FChrono/wiki/Waveshare-Display-3.5-driver-installation).
 
+on Ubuntu, enable non root access
+`sudo usermod -a -G dialout $USER`
+
 # Fix connection with arduino nano on ubuntu 22.04 
 
 On ubuntu 22.04, it seems that /dev/USB0 port is in conflict with brltty
