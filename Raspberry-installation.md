@@ -59,6 +59,24 @@ If sound is not working, start pulseaudio as a service running following command
 systemctl --user start pulseaudio.service
 ```
 
+**Redis :**
+https://habilisbest.com/install-redis-on-your-raspberrypi
+
+
+**RabbitMQ :** 
+Install
+sudo apt-get install rabbitmq-server
+
+Start on boot
+sudo systemctl enable rabbitmq-server
+
+Start now
+sudo systemctl start rabbitmq-server
+
+**Celery**
+
+sudo apt-get -y install celery
+
 # Download F3FChrono repository
 On Documents folder or your :
 ```
