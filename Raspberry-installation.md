@@ -64,6 +64,11 @@ systemctl --user start pulseaudio.service
 **Redis :**
 https://habilisbest.com/install-redis-on-your-raspberrypi
 
+```
+sudo apt install redis-server
+sudo systemctl enable redis-server
+sudo systemctl start redis-server
+```
 
 **RabbitMQ :** 
 Install
