@@ -59,6 +59,7 @@ If sound is not working, start pulseaudio as a service running following command
 systemctl --user start pulseaudio.service
 ```
 
+# Redis, celery and rabbimq for async results sending and progressbars
 **Redis :**
 https://habilisbest.com/install-redis-on-your-raspberrypi
 
