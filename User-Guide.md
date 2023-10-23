@@ -18,11 +18,15 @@
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/9e22b932-0c3d-47ce-aee1-cf1c23d2f164)
 * If needed, the course director can give a refly, a penalty or a null flight before validating the run :\
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/73b76656-ebfa-4232-befb-d65ed2351b81)
+* If the run was launched by mistake or should for any reason be restarded without giving a refly, you can stop the contest, then start it again.\
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/004d0a89-193a-4b68-abaa-789d378d5dfa)
+
+# Round cancellation
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/be4a42a5-78e9-451e-a9f0-097814c2a188)
+
+# Group scoring
 
 
-# Chrono graphical user interface description
-
-![GUI documentation](https://github.com/jomarin38/F3FChrono/blob/master/doc/images/screenshots/gui/guiDocumentation.png)
 
 
 # Webserver description
