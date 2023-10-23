@@ -1,4 +1,14 @@
-WORK IN PROGRESS
+# Quick start guide to use F3FChrono for a competition
+
+* Before powering on the main chrono unit, plug the Blueway high power USB dongle so that the hot spot starts automatically.
+* Power the main unit on (if you plan to use it for a long time, you can plug the secondary battery plug located on the bottom side of the main chrono unit
+* Install anemometer and wind vane. Both are powered using the same battery (the orange one) and a Y cable.
+* Anemometer will start automatically once plugged, there is nothing special to do here
+* Wind vane has an ON/OFF switch. You can set the 0 angle while starting the device or by pressing the push button during about 10s with wind vane in correct position.
+* External display for weather conditions has to be powered on and should start to display data automatically.
+* On the main chrono unit, the program will start automatically at boot.
+* If you are using wired buttons, you can use any of the buttons at base A or B. Just check that the wires are connected to the correct input (base A and B are labelled)
+* It is highly recommended for the course director to use a wireless button instead of the button present on the man unit (this push button has rebound issues that may cause bugs)
 
 # Chrono graphical user interface description
 
