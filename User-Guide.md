@@ -13,7 +13,7 @@
 * In the main screen, set the starting pilot number and any other setting that may be required :
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/d4617cf8-2874-4420-a649-1f1215ef4065)
 * Make sure that the correct contest is selected, then start the contest : 
-
+* In the main screen, set the starting pilot number and any other setting that may be required :
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/77ea4a3c-a7b4-4ef2-971a-9a37bb8b89da)
 
 
