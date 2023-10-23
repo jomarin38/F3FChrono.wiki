@@ -17,6 +17,7 @@
 * Once the contest is launched, use the wireless button to start and validate the runs :\
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/9e22b932-0c3d-47ce-aee1-cf1c23d2f164)
 * If needed, the course director can give a refly, a penalty or a null flight before validating the run :\
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/73b76656-ebfa-4232-befb-d65ed2351b81)
 
 
 # Chrono graphical user interface description
