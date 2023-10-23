@@ -8,11 +8,11 @@
 * External display for weather conditions has to be powered on and should start to display data automatically.
 * On the main chrono unit, the program will start automatically at boot.
 * If you are using wired buttons, you can use any of the buttons at base A or B. Just check that the wires are connected to the correct input (base A and B are labelled)
-* It is highly recommended for the course director to use a wireless button instead of the button present on the man unit (this push button has rebound issues that may cause bugs)
+* It is highly recommended for the course director to use a wireless button instead of the button present on the man unit (this push button has rebound issues that may cause bugs)\
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/7ce8c5df-249b-4c82-a12f-aba9ed25cefd)
-* In the main screen, set the starting pilot number and any other setting that may be required :
+* In the main screen, set the starting pilot number and any other setting that may be required :\
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/f97d10dd-6d70-4edc-b37f-747019a8a206)
-* Make sure that the correct contest is selected, then start the contest :
+* Make sure that the correct contest is selected, then start the contest :\
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/77ea4a3c-a7b4-4ef2-971a-9a37bb8b89da)
 
 
