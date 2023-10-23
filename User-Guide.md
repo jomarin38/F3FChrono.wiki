@@ -14,6 +14,9 @@
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/f97d10dd-6d70-4edc-b37f-747019a8a206)
 * Make sure that the correct contest is selected, then start the contest :\
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/77ea4a3c-a7b4-4ef2-971a-9a37bb8b89da)
+* Once the contest is launched, use the wireless button to start and validate the runs :\
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/9e22b932-0c3d-47ce-aee1-cf1c23d2f164)
+* If needed, the course director can give a refly, a penalty or a null flight before validating the run :\
 
 
 # Chrono graphical user interface description
