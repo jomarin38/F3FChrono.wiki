@@ -40,12 +40,12 @@ SSID : F3FCtrl
 password : F3FPassword
 ``` 
 
-The address of the webserver is visible on the main configuration page :
+The address of the webserver is visible on the main configuration page :\
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/07d7cdbc-7cbc-4502-8273-198b3504f7d3)
 
 Most probably, it should be : http://192.168.1.251:8000/administrator
 
-If it is the first time you connect or you did not connect for a long time connect first to this page to autheticate :
+If it is the first time you connect or you did not connect for a long time connect first to this page to authenticate :
 http://192.168.1.251:8000/admin
 
 ## Create an event
