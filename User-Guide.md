@@ -25,8 +25,7 @@
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/be4a42a5-78e9-451e-a9f0-097814c2a188)
 
 # Group scoring
-
-
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/a659cfad-869e-4264-8ef4-90edde50abca)
 
 
 # Webserver description
