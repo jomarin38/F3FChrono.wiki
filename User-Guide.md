@@ -22,7 +22,7 @@
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/004d0a89-193a-4b68-abaa-789d378d5dfa)\
 \
 
-** At the end of the day, don't forget to validate the last flight !**
+* At the end of the day, don't forget to validate the last flight !**
 
 # Round cancellation
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/be4a42a5-78e9-451e-a9f0-097814c2a188)
