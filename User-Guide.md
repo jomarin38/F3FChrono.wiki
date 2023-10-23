@@ -9,6 +9,8 @@
 * On the main chrono unit, the program will start automatically at boot.
 * If you are using wired buttons, you can use any of the buttons at base A or B. Just check that the wires are connected to the correct input (base A and B are labelled)
 * It is highly recommended for the course director to use a wireless button instead of the button present on the man unit (this push button has rebound issues that may cause bugs)
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/7ce8c5df-249b-4c82-a12f-aba9ed25cefd)
+
 
 # Chrono graphical user interface description
 
