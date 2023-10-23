@@ -39,6 +39,15 @@ If an external wifi dongle is connected to the USB port of the raspberry, you sh
 SSID : F3FCtrl
 password : F3FPassword
 ``` 
+
+The address of the webserver is visible on the main configuration page :
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/07d7cdbc-7cbc-4502-8273-198b3504f7d3)
+
+Most probably, it should be : http://192.168.1.251:8000/administrator
+
+If it is the first time you connect or you did not connect for a long time connect first to this page to autheticate :
+http://192.168.1.251:8000/admin
+
 ## Create an event
 
 https://github.com/jomarin38/F3FChrono/wiki/Create-a-new-event-in-the-device
@@ -46,6 +55,8 @@ https://github.com/jomarin38/F3FChrono/wiki/Create-a-new-event-in-the-device
 ## Export an event
 
 https://github.com/jomarin38/F3FChrono/wiki/Export-functions
+With default configuration, you need to export one round to F3XVault, then export to F3XVault will be done automatically at the end of each round.
+If you restart the program, you will need to export one round manually again. The reason of this behavior is that your F3XVault password is not written on the disk and kept only in memory until the program stops.
 
 ## Correct or enter times manually
 
