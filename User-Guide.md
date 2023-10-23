@@ -1,6 +1,6 @@
 # Quick start guide to use F3FChrono for a competition
 
-* Before powering on the main chrono unit, plug the Blueway high power USB dongle so that the hot spot starts automatically.
+* Before powering on the main chrono unit, plug the Blueway high power USB dongle so that the hotspot starts automatically.
 * Power the main unit on (if you plan to use it for a long time, you can plug the secondary battery plug located on the bottom side of the main chrono unit
 * Install anemometer and wind vane. Both are powered using the same battery (the orange one) and a Y cable.
 * Anemometer will start automatically once plugged, there is nothing special to do here
