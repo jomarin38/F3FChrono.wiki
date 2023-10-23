@@ -10,6 +10,8 @@
 * If you are using wired buttons, you can use any of the buttons at base A or B. Just check that the wires are connected to the correct input (base A and B are labelled)
 * It is highly recommended for the course director to use a wireless button instead of the button present on the man unit (this push button has rebound issues that may cause bugs)
 ![image](https://github.com/jomarin38/F3FChrono/assets/23299600/7ce8c5df-249b-4c82-a12f-aba9ed25cefd)
+* In the main screen, set the starting pilot number and any other setting that may be required :
+![image](https://github.com/jomarin38/F3FChrono/assets/23299600/d4617cf8-2874-4420-a649-1f1215ef4065)
 
 
 # Chrono graphical user interface description
