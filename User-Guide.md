@@ -61,3 +61,20 @@ If you restart the program, you will need to export one round manually again. Th
 ## Correct or enter times manually
 
 https://github.com/jomarin38/F3FChrono/wiki/Round-management-and-manual-corrections
+
+## Set bib numbers
+
+Two buttons in the management page of the event makes it possible to define bib numbers from an external tool :
+![image](https://user-images.githubusercontent.com/23299600/161145219-72fa131b-9024-43e7-b5e3-7ca675934344.png)
+
+Format of the exported csv file :
+![image](https://user-images.githubusercontent.com/23299600/161145380-21ff94d5-52a5-49d5-8594-4a4b4cc26d21.png)
+
+To use the Define bib numbers function, you will need to provide a csv file with the same format as the exported file. Order of the lines are not important, but you should not change the association between the id and the pilot name because the id is used to affect the bib number to the correct pilot.
+
+When using the Define bib numbers function, the bibs will be updated in F3XVault if you provide F3XVault credentials.
+
+Example of result after having defined the bib numbers :
+![image](https://user-images.githubusercontent.com/23299600/161146194-8d624f27-1424-461d-9ee2-01851a193ef8.png)
+
+Notice that the bib numbers (in blue) are now different from the entry order (first column).
