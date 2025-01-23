@@ -59,6 +59,18 @@ If sound is not working, start pulseaudio as a service running following command
 systemctl --user start pulseaudio.service
 ```
 
+On ubuntu 24.04, if you have a problem with the sound, try this :
+
+```
+sudo apt install pulseaudio pulseaudio-module-bluetooth gstreamer1.0-pulseaudio
+systemctl --user stop pipewire.socket pipewire-pulse.socket
+systemctl --user disable pipewire.socket pipewire-pulse.socket
+systemctl --user mask pipewire.socket pipewire-pulse.socket
+systemctl --user enable pulseaudio.service pulseaudio.socket
+systemctl --user start pulseaudio.service pulseaudio.socket
+```
+(source : https://www.reddit.com/r/Ubuntu/comments/1dhttkr/back_to_pulseaudio_2404/?rdt=40725)
+
 # Redis, celery and rabbimq for async results sending and progressbars
 
 **Redis :**
