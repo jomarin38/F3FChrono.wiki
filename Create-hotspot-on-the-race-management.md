@@ -9,7 +9,7 @@ sudo systemctl stop hostapd
 ```
 ## configure static IP
 ```
-sudo nano /etc/dhcpcd.conf
+sudo vi /etc/dhcpcd.conf
 ```
 go to the end of file and add this line and save file
 ```
@@ -24,7 +24,7 @@ sudo service dhcpcd restart
 Configuring dhcp server
 ```
 sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig
-sudo nano /etc/dnsmasq.conf
+sudo vi /etc/dnsmasq.conf
 ```
 Adding informations below and save file
 ```
@@ -38,7 +38,7 @@ sudo systemctl start dnsmasq
 
 ## configuring access point
 ```
-sudo nano /etc/hostapd/hostapd.conf
+sudo vi /etc/hostapd/hostapd.conf
 ```
 add informations below and save file
 ```
@@ -56,7 +56,7 @@ wpa_pairwise=TKIP
 rsn_pairwise=CCMP
 ```
 ```
-sudo nano /etc/default/hostapd
+sudo vi /etc/default/hostapd
 ```
 find the line #DAEMON_CONF and replace by information below and save file
 ```
